@@ -133,6 +133,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0160-intersection-of-two-linked-lists](https://github.com/sathwik0712/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sathwik0712/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/sathwik0712/DSA/tree/master/0234-palindrome-linked-list) |
+| [0344-reverse-string](https://github.com/sathwik0712/DSA/tree/master/0344-reverse-string) |
 | [0633-sum-of-square-numbers](https://github.com/sathwik0712/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0825-friends-of-appropriate-ages](https://github.com/sathwik0712/DSA/tree/master/0825-friends-of-appropriate-ages) |
 | [0876-middle-of-the-linked-list](https://github.com/sathwik0712/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -187,6 +188,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/sathwik0712/DSA/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/sathwik0712/DSA/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/sathwik0712/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sathwik0712/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
