@@ -9,7 +9,7 @@ public:
             int x=operations[i][0],y=operations[i][1];
             int index=map[x];
             nums[index]=y;
-            map.erase(x);
+            // map.erase(x);
             map[y]=index;
         }
         return nums;
