@@ -168,6 +168,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sathwik0712/DSA/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sathwik0712/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/sathwik0712/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sathwik0712/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sathwik0712/DSA/tree/master/0160-intersection-of-two-linked-lists) |
@@ -191,6 +192,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sathwik0712/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0344-reverse-string](https://github.com/sathwik0712/DSA/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/sathwik0712/DSA/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/sathwik0712/DSA/tree/master/1108-defanging-an-ip-address) |
@@ -317,4 +319,8 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sathwik0712/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sathwik0712/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
