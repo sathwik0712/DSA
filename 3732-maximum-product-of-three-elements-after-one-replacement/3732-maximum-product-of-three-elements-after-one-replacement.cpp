@@ -10,8 +10,6 @@ public:
             else if(abs(nums[i])>=abs(max2))
                 max2=nums[i];
         }
-        if (max1*max2>0)
-            return max1*max2*(100000);
-        return max1*max2*(-100000);
+        return abs(max1*max2*(-100000));
     }
 };
