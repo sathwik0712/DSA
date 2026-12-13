@@ -209,6 +209,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0796-rotate-string](https://github.com/sathwik0712/DSA/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/sathwik0712/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sathwik0712/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/sathwik0712/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/sathwik0712/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
