@@ -1,6 +1,6 @@
 class Solution {
 public:
-    char shift(int n,string s ,int index){
+    char shift(int n,string& s ,int index){
         char ch=s[index-1]+n;
         return ch;
     }
