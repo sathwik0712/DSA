@@ -34,6 +34,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0054-spiral-matrix](https://github.com/sathwik0712/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/sathwik0712/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/sathwik0712/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/sathwik0712/DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sathwik0712/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/sathwik0712/DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sathwik0712/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -336,6 +337,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | ------- |
 | [0046-permutations](https://github.com/sathwik0712/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sathwik0712/DSA/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/sathwik0712/DSA/tree/master/0078-subsets) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -360,5 +362,6 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sathwik0712/DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sathwik0712/DSA/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
