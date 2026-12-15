@@ -370,4 +370,5 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0078-subsets](https://github.com/sathwik0712/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sathwik0712/DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/sathwik0712/DSA/tree/master/0136-single-number) |
+| [0461-hamming-distance](https://github.com/sathwik0712/DSA/tree/master/0461-hamming-distance) |
 <!---LeetCode Topics End-->
