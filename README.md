@@ -382,6 +382,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | ------- |
 | [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
@@ -389,6 +390,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Stack
 |  |
@@ -400,10 +402,12 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
