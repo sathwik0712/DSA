@@ -380,10 +380,12 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Stack
@@ -393,9 +395,11 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 <!---LeetCode Topics End-->
