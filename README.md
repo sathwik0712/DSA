@@ -29,6 +29,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0011-container-with-most-water](https://github.com/sathwik0712/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sathwik0712/DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sathwik0712/DSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/sathwik0712/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/sathwik0712/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sathwik0712/DSA/tree/master/0047-permutations-ii) |
 | [0054-spiral-matrix](https://github.com/sathwik0712/DSA/tree/master/0054-spiral-matrix) |
@@ -137,6 +138,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0011-container-with-most-water](https://github.com/sathwik0712/DSA/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sathwik0712/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/sathwik0712/DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/sathwik0712/DSA/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/sathwik0712/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sathwik0712/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/sathwik0712/DSA/tree/master/0143-reorder-list) |
@@ -224,6 +226,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sathwik0712/DSA/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/sathwik0712/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sathwik0712/DSA/tree/master/0234-palindrome-linked-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sathwik0712/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -234,6 +237,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sathwik0712/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/sathwik0712/DSA/tree/master/0042-trapping-rain-water) |
 | [0410-split-array-largest-sum](https://github.com/sathwik0712/DSA/tree/master/0410-split-array-largest-sum) |
 | [0877-stone-game](https://github.com/sathwik0712/DSA/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -381,4 +385,8 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/sathwik0712/DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
