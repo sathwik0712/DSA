@@ -61,6 +61,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/sathwik0712/DSA/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/sathwik0712/DSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/sathwik0712/DSA/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sathwik0712/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sathwik0712/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/sathwik0712/DSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
@@ -157,6 +158,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0825-friends-of-appropriate-ages](https://github.com/sathwik0712/DSA/tree/master/0825-friends-of-appropriate-ages) |
 | [0876-middle-of-the-linked-list](https://github.com/sathwik0712/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/sathwik0712/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sathwik0712/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/sathwik0712/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sathwik0712/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sathwik0712/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -232,6 +234,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [1108-defanging-an-ip-address](https://github.com/sathwik0712/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sathwik0712/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/sathwik0712/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sathwik0712/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/sathwik0712/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sathwik0712/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
