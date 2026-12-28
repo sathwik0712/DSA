@@ -74,6 +74,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2326-spiral-matrix-iv](https://github.com/sathwik0712/DSA/tree/master/2326-spiral-matrix-iv) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sathwik0712/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sathwik0712/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -171,6 +172,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [1552-magnetic-force-between-two-balls](https://github.com/sathwik0712/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/sathwik0712/DSA/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Simulation
 |  |
@@ -181,6 +183,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2295-replace-elements-in-an-array](https://github.com/sathwik0712/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2326-spiral-matrix-iv](https://github.com/sathwik0712/DSA/tree/master/2326-spiral-matrix-iv) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sathwik0712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/sathwik0712/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
@@ -195,6 +198,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2295-replace-elements-in-an-array](https://github.com/sathwik0712/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
