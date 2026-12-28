@@ -173,6 +173,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sathwik0712/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/sathwik0712/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/sathwik0712/DSA/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sathwik0712/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -201,6 +202,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2295-replace-elements-in-an-array](https://github.com/sathwik0712/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sathwik0712/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
@@ -211,6 +213,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/sathwik0712/DSA/tree/master/0347-top-k-frequent-elements) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sathwik0712/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -233,6 +236,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sathwik0712/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sathwik0712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sathwik0712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/sathwik0712/DSA/tree/master/3894-traffic-signal-color) |
@@ -267,6 +271,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sathwik0712/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/sathwik0712/DSA/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sathwik0712/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
