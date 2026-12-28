@@ -123,6 +123,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [3870-count-commas-in-range](https://github.com/sathwik0712/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/sathwik0712/DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sathwik0712/DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/sathwik0712/DSA/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -180,6 +181,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2326-spiral-matrix-iv](https://github.com/sathwik0712/DSA/tree/master/2326-spiral-matrix-iv) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sathwik0712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/sathwik0712/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -223,6 +225,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sathwik0712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sathwik0712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sathwik0712/DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
