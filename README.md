@@ -113,6 +113,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0002-add-two-numbers](https://github.com/sathwik0712/DSA/tree/master/0002-add-two-numbers) |
 | [0326-power-of-three](https://github.com/sathwik0712/DSA/tree/master/0326-power-of-three) |
 | [0633-sum-of-square-numbers](https://github.com/sathwik0712/DSA/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/sathwik0712/DSA/tree/master/0877-stone-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sathwik0712/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sathwik0712/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -388,12 +389,14 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0090-subsets-ii](https://github.com/sathwik0712/DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/sathwik0712/DSA/tree/master/0136-single-number) |
 | [0461-hamming-distance](https://github.com/sathwik0712/DSA/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sathwik0712/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
@@ -402,6 +405,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sathwik0712/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Stack
 |  |
