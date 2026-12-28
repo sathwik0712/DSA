@@ -75,6 +75,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2326-spiral-matrix-iv](https://github.com/sathwik0712/DSA/tree/master/2326-spiral-matrix-iv) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -223,6 +224,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0410-split-array-largest-sum](https://github.com/sathwik0712/DSA/tree/master/0410-split-array-largest-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/sathwik0712/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sathwik0712/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
@@ -267,6 +269,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sathwik0712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Greedy
 |  |
 | ------- |
@@ -444,4 +447,8 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sathwik0712/DSA/tree/master/0319-bulb-switcher) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
