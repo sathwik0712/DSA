@@ -197,6 +197,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0142-linked-list-cycle-ii](https://github.com/sathwik0712/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sathwik0712/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0347-top-k-frequent-elements](https://github.com/sathwik0712/DSA/tree/master/0347-top-k-frequent-elements) |
+| [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sathwik0712/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -230,6 +231,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2000-reverse-prefix-of-word](https://github.com/sathwik0712/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sathwik0712/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sathwik0712/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sathwik0712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sathwik0712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -255,6 +257,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sathwik0712/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sathwik0712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sathwik0712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
