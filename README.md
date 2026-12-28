@@ -79,6 +79,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sathwik0712/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sathwik0712/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
@@ -316,6 +317,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/sathwik0712/DSA/tree/master/1291-sequential-digits) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## String Matching
 |  |
 | ------- |
