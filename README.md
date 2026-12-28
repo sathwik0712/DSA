@@ -77,6 +77,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sathwik0712/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -271,6 +272,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sathwik0712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
