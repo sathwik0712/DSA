@@ -111,6 +111,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sathwik0712/DSA/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/sathwik0712/DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/sathwik0712/DSA/tree/master/0326-power-of-three) |
 | [0633-sum-of-square-numbers](https://github.com/sathwik0712/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
@@ -425,4 +426,8 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0102-binary-tree-level-order-traversal](https://github.com/sathwik0712/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sathwik0712/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sathwik0712/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
