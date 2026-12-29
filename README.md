@@ -76,6 +76,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2326-spiral-matrix-iv](https://github.com/sathwik0712/DSA/tree/master/2326-spiral-matrix-iv) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sathwik0712/DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sathwik0712/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/sathwik0712/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -272,6 +273,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sathwik0712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/sathwik0712/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sathwik0712/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -411,6 +413,7 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 | [0136-single-number](https://github.com/sathwik0712/DSA/tree/master/0136-single-number) |
 | [0461-hamming-distance](https://github.com/sathwik0712/DSA/tree/master/0461-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/sathwik0712/DSA/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -455,4 +458,16 @@ Welcome to my repository dedicated to mastering Data Structures and Algorithms. 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sathwik0712/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sathwik0712/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
